@@ -1,0 +1,177 @@
+{
+  "retorquere/zotero-better-bibtex": {
+    "xpi_seen": true
+  },
+  "boan-anbo/cite-non-english": {
+    "xpi_seen": true
+  },
+  "inciteful-xyz/inciteful-zotero-plugin": {
+    "xpi_seen": true
+  },
+  "l0o0/jasminum": {
+    "xpi_seen": true
+  },
+  "scitedotai/scite-zotero-plugin": {
+    "xpi_seen": true
+  },
+  "muisedestiny/zotero-citation": {
+    "xpi_seen": true
+  },
+  "federicotorrielli/zotero-metadata-hunter": {
+    "xpi_seen": true
+  },
+  "fkguo/zotero-inspire": {
+    "xpi_seen": true
+  },
+  "retorquere/zotero-pmcid-fetcher": {
+    "xpi_seen": true
+  },
+  "redleafnew/delitemwithatt": {
+    "xpi_seen": true
+  },
+  "l0o0/tara": {
+    "xpi_seen": true
+  },
+  "windingwind/zotero-actions-tags": {
+    "xpi_seen": true
+  },
+  "github-young/zotero-better-authors": {
+    "xpi_seen": true
+  },
+  "retorquere/zotero-date-from-last-modified": {
+    "xpi_seen": true
+  },
+  "dschaehi/zotero-focused-mode": {
+    "xpi_seen": true
+  },
+  "northword/zotero-format-metadata": {
+    "xpi_seen": true
+  },
+  "muisedestiny/zotero-reference": {
+    "xpi_seen": true
+  },
+  "muisedestiny/zotero-style": {
+    "xpi_seen": true
+  },
+  "wshanks/zutilo": {
+    "xpi_seen": true
+  },
+  "introfini/mcp-server-zotero-dev": {
+    "xpi_seen": true
+  },
+  "muisedestiny/zotero-attanger": {
+    "xpi_seen": true
+  },
+  "wileyyugioh/zotmoov": {
+    "xpi_seen": true
+  },
+  "retorquere/zotero-open-pdf": {
+    "xpi_seen": true
+  },
+  "josesiqueira/zotero-watch-folder": {
+    "xpi_seen": true
+  },
+  "chenglongma/zoplicate": {
+    "xpi_seen": true
+  },
+  "dvanoni/notero": {
+    "xpi_seen": true
+  },
+  "aidenlx/zotlit": {
+    "xpi_seen": true
+  },
+  "syt2/zotero-addons": {
+    "xpi_seen": true
+  },
+  "allanchain/zotero-arxiv-workflow": {
+    "xpi_seen": true
+  },
+  "volatile-static/chartero": {
+    "xpi_seen": true
+  },
+  "018/zotcard": {
+    "xpi_seen": true
+  },
+  "windingwind/zotero-better-notes": {
+    "xpi_seen": true
+  },
+  "max3925vats/zotero-docling": {
+    "xpi_seen": true
+  },
+  "daeh/zotero-markdb-connect": {
+    "xpi_seen": true
+  },
+  "ub-mannheim/zotero-ocr": {
+    "xpi_seen": true
+  },
+  "xujialiu/zotero-openreader": {
+    "xpi_seen": true
+  },
+  "dominic-dallosto/zotero-reading-list": {
+    "xpi_seen": true
+  },
+  "janbaykara/zotero-syllabus": {
+    "xpi_seen": true
+  },
+  "egh/zotxt": {
+    "xpi_seen": true
+  },
+  "windingwind/zotero-pdf-translate": {
+    "xpi_seen": true
+  },
+  "muisedestiny/zotero-gpt": {
+    "xpi_seen": true
+  },
+  "jlegewie/beaver-zotero": {
+    "xpi_seen": true
+  },
+  "jorgepb96/nodus": {
+    "xpi_seen": true,
+    "confirmed": {
+      "reason": null,
+      "replacement": "https://github.com/jorgepb96/nodus-research"
+    }
+  },
+  "papersgpt/papersgpt-for-zotero": {
+    "xpi_seen": true
+  },
+  "dralkh/seerai": {
+    "xpi_seen": true
+  },
+  "54yyyu/zotero-mcp": {
+    "xpi_seen": true
+  },
+  "introfini/zotseek": {
+    "xpi_seen": true
+  },
+  "tefkah/zotero-night": {
+    "xpi_seen": true
+  },
+  "_cleanup": {
+    "automation/curation-entry-8ad8f45d67ea730f": {
+      "item": {
+        "name": "Nodus",
+        "url": "https://github.com/jorgepb96/nodus",
+        "description": "Desktop research workspace that turns Zotero libraries into idea graphs, semantic search, gap analysis, and citation-grounded writing.",
+        "occurrence": 0
+      },
+      "action": "Update URL",
+      "reason": "https://github.com/jorgepb96/nodus-research",
+      "pending": false
+    }
+  },
+  "_cleanup_policy": {
+    "inactive_days": 365,
+    "minimum_age_months": 2,
+    "missing_checks": 3,
+    "missing_check_interval_days": 6,
+    "minimum_readme_characters": 200,
+    "correction_hours": 48,
+    "maximum_daily_rechecks": 10,
+    "maximum_read_requests": 600,
+    "maximum_project_requests": 24,
+    "maximum_asset_bytes": 26214400,
+    "inactivity_exemptions": {},
+    "override_label": "curation:override"
+  }
+}
